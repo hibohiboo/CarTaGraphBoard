@@ -13,6 +13,7 @@
 - [決定](/decisions/index.md)
 - [コンポーネント](/design/components.md)
 - [ルール](/design/rules.md)
+- [動き方の型](/design/tactics.md)
 - [最初の1回のひとそろい](/design/starter.md)
 - [用語集](/design/glossary.md)
 - [書き方](/process/writing.md)
